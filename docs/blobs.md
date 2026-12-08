@@ -11,8 +11,8 @@ make no claim that anyone may.
 
 | What | Origin | Pin | Licence | Redistribute? |
 |---|---|---|---|---|
-| Kernel recipe `a7s-linux-lts` (Linux 6.18.66 and the patch series; fetches the row below itself) | github.com/DockSeed/a7s-linux-lts | commit `dc92172f6d6f`, `scripts/stages/kernel.sh` | GPL-2.0 | yes |
-| Linux 6.18.66 | cdn.kernel.org | by `a7s-linux-lts`: sha256 | GPL-2.0 | yes |
+| Kernel recipe `a7s-linux-lts` (Linux 6.18.67 and the patch series; fetches the row below itself) | github.com/DockSeed/a7s-linux-lts | commit `9832d4cf260a`, `scripts/stages/kernel.sh` | GPL-2.0 | yes |
+| Linux 6.18.67 | cdn.kernel.org | by `a7s-linux-lts`: sha256 | GPL-2.0 | yes |
 | Kernel packages `linux-image`, `linux-headers`, `a7s-kernel-hook`, `a7s-aic8800-dkms` (unless `A7S_KERNEL=build`) | github.com/DockSeed/a7s-linux-lts, the release of `KERNEL_RELEASE_TAG` | sha256 of each file, `scripts/stages/kernel.sh` | GPL-2.0 | yes |
 | Boot-chain recipe `a733-bootchain` (U-Boot, TF-A and the patches on both; fetches the rows below itself) | github.com/DockSeed/a733-bootchain | commit `797a561442a4`, `scripts/stages/bootchain.sh` | GPL / BSD-3-Clause, per file; the image carries their notices ([image](image.md#what-is-in-it)) | yes |
 | Boot-chain package `u-boot-dlan17` (build glue, with the DRAM blob `awbin/a733/ddr.bin`) | github.com/radxa-pkg/u-boot-dlan17 | by `a733-bootchain`: commit, `ddr.bin` sha256 | glue: GPL-3+ (its `debian/copyright`); `ddr.bin`: binary without licence text, which that `debian/copyright` lists under `Files: *` (GPL-3+) | `ddr.bin`: no |
