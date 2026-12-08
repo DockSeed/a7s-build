@@ -36,7 +36,7 @@ KERNEL_RECIPE_COMMIT="9832d4cf260a46a3dd26c5eef28cb34e82d24cfe"
 # against it).
 # The asset names are the ones of the release's SHA256SUMS: the recipe names
 # the files of a test build without "~" (6.18.59~t4-1 is 6.18.59.t4-1); a
-# release's 6.18.65-1 has none.
+# release's 6.18.67-1 has none.
 KERNEL_RELEASE_TAG="v6.18.67-R1"
 KERNEL_RELEASE_COMMIT="9832d4cf260a46a3dd26c5eef28cb34e82d24cfe"
 KERNEL_RELEASE_NAME="6.18.67-r1"
