@@ -27,7 +27,7 @@
 # The recipe, pinned to a COMMIT (main moves). To bump it: build, compare the
 # result, test on a board, then change it here.
 KERNEL_RECIPE_URL="https://github.com/DockSeed/a7s-linux-lts.git"
-KERNEL_RECIPE_COMMIT="f87a9f13860f86b04b95a32fa77d91e5bce7f869"
+KERNEL_RECIPE_COMMIT="a9c9f8d72d976efedca5b984c037382ca80b3d9c"
 
 # The release of that recipe the image can install instead of building the
 # kernel (A7S_KERNEL=release). The packages are pinned by sha256; the release
@@ -36,21 +36,21 @@ KERNEL_RECIPE_COMMIT="f87a9f13860f86b04b95a32fa77d91e5bce7f869"
 # against it).
 # The asset names are the ones of the release's SHA256SUMS: the recipe names
 # the files of a test build without "~" (6.18.59~t4-1 is 6.18.59.t4-1); a
-# release's 6.18.70-1 has none.
-KERNEL_RELEASE_TAG="v6.18.70-R1"
-KERNEL_RELEASE_COMMIT="f87a9f13860f86b04b95a32fa77d91e5bce7f869"
-KERNEL_RELEASE_NAME="6.18.70-r1"
+# release's 6.18.70-2 has none.
+KERNEL_RELEASE_TAG="v6.18.70-R2"
+KERNEL_RELEASE_COMMIT="a9c9f8d72d976efedca5b984c037382ca80b3d9c"
+KERNEL_RELEASE_NAME="6.18.70-r2"
 KERNEL_RELEASE_DTB="allwinner/sun60i-a733-cubie-a7s.dtb"
 KERNEL_RELEASE_BASE_URL="https://github.com/DockSeed/a7s-linux-lts/releases/download/${KERNEL_RELEASE_TAG}"
-KERNEL_RELEASE_IMAGE_DEB="linux-image-${KERNEL_RELEASE_NAME}_6.18.70-1_arm64.deb"
-KERNEL_RELEASE_IMAGE_SHA256="99838f727aa12b86da57c1a129b4b762eb3f375147d4f341f9ee3c3a8266c849"
-KERNEL_RELEASE_HEADERS_DEB="linux-headers-${KERNEL_RELEASE_NAME}_6.18.70-1_arm64.deb"
-KERNEL_RELEASE_HEADERS_SHA256="59cfceb830ac080e72605b2c2a358bcb971d19143f985168220bfc540eec6ce7"
-KERNEL_RELEASE_HOOK_DEB="a7s-kernel-hook_6.18.70-1_all.deb"
-KERNEL_RELEASE_HOOK_SHA256="b9e237cc4fdc7339a263b8dc53df1c5b35e68aa26b5af84a079e9e4662b51a12"
+KERNEL_RELEASE_IMAGE_DEB="linux-image-${KERNEL_RELEASE_NAME}_6.18.70-2_arm64.deb"
+KERNEL_RELEASE_IMAGE_SHA256="5883bc1410f83b115ebd63cf7e760dd459ff5f3a5037f3e724988a6254367394"
+KERNEL_RELEASE_HEADERS_DEB="linux-headers-${KERNEL_RELEASE_NAME}_6.18.70-2_arm64.deb"
+KERNEL_RELEASE_HEADERS_SHA256="cae9ee8a1a20037e888360ce0989266b331869c936b4f81c05a2c668235a81d8"
+KERNEL_RELEASE_HOOK_DEB="a7s-kernel-hook_6.18.70-2_all.deb"
+KERNEL_RELEASE_HOOK_SHA256="165db243acbc766c710bd0fd05133c15d816a505386c0ec5db3d8d75cc873701"
 # The WLAN driver source for DKMS, from the same release (scripts/stages/wifi.sh).
-KERNEL_RELEASE_DKMS_DEB="a7s-aic8800-dkms_6.18.70-1_all.deb"
-KERNEL_RELEASE_DKMS_SHA256="e23e6adde5f1348bf2435b202634c10f6d40c757c44f3d44131653fbf7fd984f"
+KERNEL_RELEASE_DKMS_DEB="a7s-aic8800-dkms_6.18.70-2_all.deb"
+KERNEL_RELEASE_DKMS_SHA256="b83d4ba97e0b887839072056f4aa7c4d1dfb16ecf3c45edba8235a39bd49a689"
 
 # Where the pinned recipe is checked out.
 kernel_dir() { printf '%s\n' "${WORK_DIR}/a7s-linux-lts"; }
