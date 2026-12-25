@@ -110,6 +110,16 @@ reboot (`localectl` does not stick on *Debian*).
 The board has no battery for its clock: after power-on the clock starts at the
 time the image was built, and NTP sets it once the network is up.
 
+The CPU clock does not drop to its lowest steps, also when idle. Several steps
+share the lowest voltage, and at the same voltage a lower clock needs about
+the same energy for the same work. The kernel therefore skips most of these
+steps (`schedutil`, the default, and `ondemand` do this). The lowest step it
+still uses depends on the chip and on the core type, for example 1404 MHz.
+Idle cores use CPU idle states instead. To limit the clock until the next
+reboot, write (as root) a lower value in kHz to `scaling_max_freq` in
+`/sys/devices/system/cpu/cpufreq/policy*/`; below that step the governors use
+the lower steps too.
+
 As a Wi-Fi client the board takes its country from the access point it joins.
 To run it as an access point on 5 GHz, set the country first with
 `sudo a7s-wifi-country DE`, see [access point](docs/image.md#access-point).
